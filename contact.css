@@ -1,0 +1,280 @@
+.contact-section {
+  width: 100%;
+  background: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+.contact-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 80px 8%;
+  gap: 3rem;
+  
+}
+
+.contact-left {
+  
+}
+
+.contact-left h1 {
+  font-size: 4rem;
+  margin-bottom: 16px;
+}
+
+.contact-sub {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+
+
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 200ms;
+}
+
+.social-links a:hover {
+  color: #818181;
+  transform: scale(1.1);
+}
+/* 
+.social-links .fa-faceboook-f:hover {
+        color: #1357b1;
+
+} */
+
+/* .social-links .fa-instagram:hover {
+    color: #dd2a7b;
+
+} */
+
+.social-links a i {
+  transition: 200ms;
+}
+
+
+
+
+.social-links i {
+  font-size: 1.4rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+.contact-right {
+  flex: 1 1 420px;
+  text-align: center;
+}
+
+.contact-right img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.contact-bottom {
+  border-top: 1px solid #dedede;
+  padding: 80px 8%;
+  margin-bottom: 8%;
+}
+
+.contact-bottom h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-left,
+.form-right {
+  flex: 1 1 300px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  margin-bottom: 24px;
+  font-size: 1rem;
+}
+
+textarea {
+  height: 150px;
+  resize: none;
+}
+
+button {
+  position: absolute;
+  right: 0;
+  bottom: -60px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #333;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+      background: #605e5e;
+      transition: 200ms;
+
+}
+
+
+
+.social-links .fa-twitter, .social-links .fa-linkedin-in {
+    color: #1DA1F2;
+}
+
+.social-links .fa-facebook-f {
+    color: #1357b1;
+}
+
+
+.social-links .fa-instagram {
+    color: #dd2a7b;
+}
+
+.social-links {
+  display: grid;
+  grid-template-columns: max-content max-content;
+
+ 
+  gap: 20px 60px;
+}
+
+
+
+
+
+.footer {
+  background-color: rgb(245, 245, 245);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 8vh;
+  margin-top: 2rem;
+  box-shadow: rgba(67, 71, 85, 0.27) 0px 0px 0.25em, rgba(90, 125, 188, 0.05) 0px 0.25em 1em;
+}
+
+.footer ul {
+  display: flex;
+}
+
+.footer li {
+  margin-right: 1.5rem;
+  list-style: none;
+}
+
+.footer a {
+  text-decoration: none;
+
+  color: rgb(117, 117, 117);
+}
+
+.footer a:hover {
+  color: rgb(44, 44, 44);
+  transition: 200ms;
+}
+
+.footer p {
+  color: rgb(117, 117, 117);
+  letter-spacing: 1px;
+}
+
+
+
+
+@media (max-width: 829px) {
+  .footer-links {
+    display: none;
+  }
+
+  .footer {
+    justify-content: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+  .contact-left h1 {
+    font-size: 3rem;
+  }
+
+  .social-links {
+    grid-template-columns: 1fr;
+  }
+
+ 
+
+}
+

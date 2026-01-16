@@ -1,0 +1,118 @@
+.main-lesson-box {
+    padding: 4rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+
+.lesson-box {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 1.5rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    text-align: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.08) 0px 10px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+    transition: 
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.lesson-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 
+        rgba(0, 0, 0, 0.15) 0px 20px 35px,
+        rgba(0, 0, 0, 0.08) 0px 10px 15px;
+}
+
+
+.intro-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.intro-box i {
+    font-size: 1.6rem;
+    color: var(--head-label);
+}
+
+.intro-box h2 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--head-label);
+    white-space: nowrap;
+}
+
+
+.img-box {
+    width: 100%;
+    height: 170px;
+    overflow: hidden;
+    border-radius: 12px;
+    
+}
+
+.lesson-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    
+}
+
+
+
+.lesson-box:hover img {
+    transform: scale(1.2);
+    filter: blur(2px);
+    transition: 200ms;
+    
+}
+
+
+.lesson-box p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--big-text);
+    opacity: 0.9;
+}
+
+.read-button {
+    background-color: rgb(160, 157, 157);
+    width: 50%;
+    border-radius: 6px
+    
+}
+
+.read-button:hover {
+
+    transform: scale(1.1);
+    transition: 200ms ease-in-out;
+    color: white;
+    background-color: gray;
+
+}
+
+.read-button a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+
+@media (max-width: 480px) {
+    .intro-box h2 {
+        font-size: 1rem;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .img-box {
+        height: 150px;
+    }
+}
